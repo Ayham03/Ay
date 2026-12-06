@@ -13,12 +13,12 @@
 <meta property="og:url" content="https://ayham03.github.io/Ay/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#0a1533; --navy2:#142560; --navy3:#1b2f78; --gold:#b8975a; --gold2:#e6d3a0;
   --ivory:#f6f3ec; --paper:#fff; --ink:#141b34; --muted:#5d6785; --line:#e6e1d4;
-  --serif:'Fraunces',Georgia,'Times New Roman',serif; --sans:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;--serif:'Fraunces',Georgia,'Times New Roman',serif; --sans:'Plus Jakarta Sans','Segoe UI',system-ui,sans-serif;
   --r:22px; --shadow:0 10px 30px rgba(10,21,51,.08);
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -48,7 +48,7 @@ svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stro
   background:radial-gradient(70% 90% at 85% 10%,rgba(184,151,90,.22),transparent 60%),radial-gradient(60% 80% at 0% 100%,rgba(27,47,120,.8),transparent 70%),linear-gradient(160deg,var(--navy),#0f1f55)}
 .hero::before{content:"";position:absolute;inset:0;opacity:.07;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M32 4l7 16 16-7-7 16 16 7-16 7 7 16-16-7-7 16-7-16-16 7 7-16-16-7 16-7-7-16 16 7z' fill='none' stroke='%23e6d3a0' stroke-width='1'/%3E%3C/svg%3E")}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
 .eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
 h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,6vw,70px);line-height:1.06;margin:18px 0 18px;letter-spacing:-.01em}
@@ -177,6 +177,70 @@ section{padding:96px 0 0}
 footer{background:#070e24;color:#8f9bc0;padding:26px 0;font-size:13.5px;text-align:center}
 footer b{color:#cfd6ee}
 
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.mono-l{font-family:var(--mono)}
+.code{width:min(470px,100%);justify-self:end;background:#0a1230;border:1px solid rgba(230,211,160,.28);border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden;text-align:left}
+.code .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.08)}
+.code .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.code .bar i:nth-child(2){background:#febc2e}.code .bar i:nth-child(3){background:#28c840}
+.code .bar span{margin-inline-start:10px;font:500 12px var(--mono);color:#8f9bc0}
+.code pre{padding:20px 22px 24px;font:400 13px/1.85 var(--mono);color:#cfd6ee;overflow-x:auto;white-space:pre;direction:ltr}
+.code .k{color:var(--gold2)}.code .s{color:#9ad1ff}.code .p{color:#6f7ba3}
+.code .l{display:block}
+@media (prefers-reduced-motion:no-preference){.code .l{opacity:0;transform:translateX(-8px);animation:ln .5s forwards}}
+@keyframes ln{to{opacity:1;transform:none}}
+.status{display:flex;align-items:center;gap:9px;margin-top:20px;font:500 12.5px var(--mono);color:#aeb8d9}
+.status i{width:9px;height:9px;border-radius:50%;background:#28c840;box-shadow:0 0 0 4px rgba(40,200,64,.2);flex:none}
+.dark{background:linear-gradient(165deg,var(--navy),#0f1f55);color:#fff;position:relative;overflow:hidden;margin-top:96px;padding:90px 0}
+.dark .head h2{color:#fff}.dark .head p{color:#b7c0de}
+.msgs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.msg{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:20px 20px 18px;transition:.25s}
+.msg:hover{background:rgba(255,255,255,.11);transform:translateY(-3px);border-color:rgba(230,211,160,.5)}
+.msg b{display:block;font:600 22px var(--mono);color:var(--gold2);letter-spacing:.02em}
+.msg span{display:block;margin-top:8px;color:#e3e8f8;font-weight:600;font-size:15px;line-height:1.4}
+.msg small{display:block;margin-top:6px;color:#8f9bc0;font-size:12.5px}
+.flow{display:flex;align-items:stretch;gap:0;margin-top:36px;flex-wrap:wrap}
+.step{flex:1 1 200px;position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px}
+.step .n{font:600 12px var(--mono);color:var(--gold2);letter-spacing:.1em}
+.step h4{margin-top:6px;font-size:16.5px;line-height:1.35}
+.step p{margin-top:6px;color:#aeb8d9;font-size:14px}
+.arr{flex:0 0 38px;display:grid;place-items:center;color:var(--gold)}
+.arr svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stds{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.std{font:500 13px var(--mono);padding:8px 16px;border-radius:999px;border:1px solid rgba(230,211,160,.45);color:var(--gold2);background:rgba(184,151,90,.1)}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.build{display:grid;gap:0}
+.bstep{display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.bstep:last-child{border:0}
+.bstep .n{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font:600 14px var(--mono);color:var(--navy);background:linear-gradient(145deg,var(--gold2),var(--gold))}
+.bstep h4{color:var(--navy);font-size:16px}.bstep p{color:var(--muted);font-size:14.5px;margin-top:2px}
+.matrix{display:grid;gap:14px}
+.matrix .r{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:start;padding-bottom:14px;border-bottom:1px dashed var(--line)}
+.matrix .r:last-child{border:0;padding:0}
+.matrix .r b{font:600 12px var(--mono);color:var(--gold);letter-spacing:.08em;text-transform:uppercase;padding-top:7px}
+.arch{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:18px;background:#f6f3ec;border:1px dashed #d8d1bd;border-radius:16px;margin-top:18px}
+.arch .nd{flex:1 1 90px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 8px;font:600 12px var(--mono);color:var(--navy);line-height:1.4}
+.arch .nd.hi{background:var(--navy);color:var(--gold2);border-color:var(--navy)}
+.arch .ar{color:var(--gold);flex:0 0 auto}
+.arch .ar svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.stop{position:relative;padding:0 14px}
+.stop::before{content:"";position:absolute;top:19px;left:-50%;right:50%;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 14px)}
+.stop:first-child::before{display:none}
+.stop .pin{position:relative;z-index:1;width:40px;height:40px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:var(--navy);color:var(--gold2);font:600 13px var(--mono);box-shadow:0 0 0 6px rgba(184,151,90,.18)}
+.stop .card{text-align:center}
+.stop .cty{font:600 11.5px var(--mono);letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.stop h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin:6px 0 2px;line-height:1.3;font-weight:600}
+.stop .u{color:var(--muted);font-weight:600;font-size:14px}
+.stop .yr{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:var(--navy);background:#f1ecdd;padding:4px 12px;border-radius:999px}
+@media (max-width:900px){
+  .msgs{grid-template-columns:1fr 1fr}.stack{grid-template-columns:1fr}.arr{transform:rotate(90deg);flex:0 0 100%;height:30px}
+  .code{justify-self:center}.journey{grid-template-columns:1fr;gap:26px}.stop::before{display:none}
+  .matrix .r{grid-template-columns:1fr;gap:6px}.matrix .r b{padding:0}
+  .dark{margin-top:72px;padding:70px 0}
+}
+@media (max-width:560px){.msgs{grid-template-columns:1fr}.code pre{font-size:11.5px}}
+
 /* reveal */
 @media (prefers-reduced-motion:no-preference){
   .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -202,16 +266,18 @@ footer b{color:#cfd6ee}
 @media (max-width:480px){.job{padding:22px 20px}.badge{font-size:11.5px;padding:8px 12px}.fact b{font-size:32px}}
 @media print{.nav,.btns,.qrcol .btn,.burger{display:none!important}.rv{opacity:1!important;transform:none!important}.hero,.contact{background:#0a1533!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ayham Hakim Ben Jama","jobTitle":"Banking Operations & Foreign Affairs Specialist | Software Engineer","url":"https://ayham03.github.io/Ay/","email":"mailto:Ayhamlaptop03@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Tripoli","addressCountry":"LY"},"knowsAbout":["SWIFT messaging","Documentary credits","UCP 600","Flutter","Dart","UI/UX design","Cybersecurity"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Al-Refaq National University"},{"@type":"CollegeOrUniversity","name":"Üsküdar University"},{"@type":"CollegeOrUniversity","name":"Belarusian State University"}]}</script>
 </head>
 <body>
 
+<div class="progress" id="prog"></div>
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Home"><b>AH</b><span>Ayham Ben Jama</span></a>
     <nav class="links" id="links" aria-label="Main">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a>
-      <a href="#skills">Skills</a><a href="#projects">Projects</a>
-      <a class="cta" href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#banking">Banking</a>
+      <a href="#stack">Stack</a><a href="#projects">Projects</a><a href="#education">Education</a>
+      <a class="cta" href="assets/Ayham-Hakim-Ben-Jama-CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
       <svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -226,16 +292,16 @@ footer b{color:#cfd6ee}
       <span class="eyebrow">Tripoli, Libya</span>
       <h1>Ayham Hakim <em>Ben&nbsp;Jama</em></h1>
       <p class="headline">Banking Operations &amp; Foreign Affairs Specialist <span>|</span> Software Engineer</p>
-      <p class="lead">Where international banking meets software engineering — SWIFT messaging and documentary credits by day, Flutter apps, dashboards and secure systems by design.</p>
+      <div class="status"><i></i>Banking operations · Software engineering · Tripoli, Libya</div>
+      <p class="lead" style="margin-top:14px">Where international banking meets software engineering — SWIFT messaging and documentary credits by day, Flutter apps, dashboards and secure systems by design.</p>
       <div class="btns">
         <a class="btn gold" href="#contact">Get in touch <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-        <a class="btn line" href="#experience">View experience</a>
+        <a class="btn line" href="assets/Ayham-Hakim-Ben-Jama-CV.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 20h16"/></svg> Download CV</a>
       </div>
     </div>
-    <div class="photo">
-      <div class="frame"><div class="mono"><span>AH</span><small>Banking Operations<br>&amp; Software Engineering</small></div></div>
-      <div class="badge b"><i></i><div>Operations &amp; Foreign Affairs<small>Banking sector · 2026 — Present</small></div></div>
-      <div class="badge a"><i></i><div>Freelance Software Developer<small>September 2024 — Present</small></div></div>
+    <div class="code" aria-label="Profile summary">
+      <div class="bar"><i></i><i></i><i></i><span>profile.json</span></div>
+<pre><span class="l" style="animation-delay:0.2s"><span class="p">{</span></span><span class="l" style="animation-delay:0.3s">  <span class="k">"name"</span>: <span class="s">"Ayham Hakim Ben Jama"</span>,</span><span class="l" style="animation-delay:0.4s">  <span class="k">"roles"</span>: [</span><span class="l" style="animation-delay:0.5s">    <span class="s">"Banking Operations Specialist"</span>,</span><span class="l" style="animation-delay:0.6s">    <span class="s">"Software Engineer"</span></span><span class="l" style="animation-delay:0.7s">  ],</span><span class="l" style="animation-delay:0.8s">  <span class="k">"banking"</span>: [<span class="s">"SWIFT"</span>, <span class="s">"Documentary Credits"</span>,</span><span class="l" style="animation-delay:0.9s">              <span class="s">"UCP 600"</span>],</span><span class="l" style="animation-delay:1.0s">  <span class="k">"engineering"</span>: [<span class="s">"Flutter"</span>, <span class="s">"Dart"</span>, <span class="s">"UI/UX"</span>],</span><span class="l" style="animation-delay:1.1s">  <span class="k">"security"</span>: <span class="s">"Cybersecurity Fundamentals"</span>,</span><span class="l" style="animation-delay:1.2s">  <span class="k">"studied_in"</span>: [<span class="s">"Belarus"</span>, <span class="s">"Turkey"</span>, <span class="s">"Libya"</span>],</span><span class="l" style="animation-delay:1.3s">  <span class="k">"languages"</span>: [<span class="s">"Arabic"</span>, <span class="s">"English"</span>],</span><span class="l" style="animation-delay:1.4s">  <span class="k">"location"</span>: <span class="s">"Tripoli, Libya"</span></span><span class="l" style="animation-delay:1.5s"><span class="p">}</span></span></pre>
     </div>
   </div>
 </section>
@@ -297,27 +363,44 @@ footer b{color:#cfd6ee}
   </div>
 </div></section>
 
-<section id="education"><div class="wrap">
-  <div class="head rv"><span class="tag">Education</span><h2>An international academic path</h2><p>Studies across Belarus, Turkey and Libya in security, engineering and computer science.</p></div>
-  <div class="edu">
-    <div class="card first rv"><span class="yr">3rd &amp; 4th Year</span><h3>B.Sc. Computer Science</h3><p class="sub">Software Engineering Track</p><p class="uni">Al-Refaq National University<span>Libya</span></p></div>
-    <div class="card rv"><span class="yr">2nd Year</span><h3>Computer Engineering</h3><p class="sub">&nbsp;</p><p class="uni">Üsküdar University<span>Turkey</span></p></div>
-    <div class="card rv"><span class="yr">1st Year</span><h3>Information Security</h3><p class="sub">&nbsp;</p><p class="uni">Belarusian State University<span>Belarus</span></p></div>
-  </div>
-  <h3 class="sub-h rv">Certifications</h3>
-  <div class="certs">
-    <div class="card cert rv"><span class="n">1</span><div><h4>UI/UX Design Certification</h4><p>Accredited by the United Nations (UN)</p></div></div>
-    <div class="card cert rv"><span class="n">2</span><div><h4>Mobile Application Development — Flutter</h4></div></div>
-    <div class="card cert rv"><span class="n">3</span><div><h4>Cybersecurity Fundamentals</h4><p>Specialized Professional Certificate — Systems Protection &amp; Information Security</p></div></div>
-  </div>
-</div></section>
 
-<section id="skills"><div class="wrap">
-  <div class="head rv"><span class="tag">Skills</span><h2>Technical &amp; professional skills</h2></div>
-  <div class="skills">
-    <div class="card rv"><h3>Banking &amp; Finance</h3><div class="chips"><span class="chip">SWIFT Messaging</span><span class="chip">Documentary Credits</span><span class="chip">UCP 600</span><span class="chip">MT700 / 707 / 750 / 754</span><span class="chip">MT103</span><span class="chip">MT752</span><span class="chip">Alliance Access / Entry</span><span class="chip">CBL / IRIS</span><span class="chip">SWIFT CSP (CSCF)</span></div></div>
-    <div class="card rv"><h3>Software Engineering</h3><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">UI/UX Design</span><span class="chip">Database Design</span><span class="chip">Algorithm Design</span><span class="chip">Systems Analysis</span><span class="chip">Dashboards</span></div></div>
-    <div class="card rv"><h3>Security</h3><div class="chips"><span class="chip">Cybersecurity</span><span class="chip">Systems Protection</span><span class="chip">Information Security</span></div></div>
+<div class="dark" id="banking"><div class="wrap">
+  <div class="head rv"><span class="tag">Banking operations toolkit</span><h2>SWIFT messaging &amp; documentary credits</h2><p>The message types, standards and platforms behind my day-to-day work in international banking operations.</p></div>
+  <div class="msgs">
+    <div class="msg rv"><b>MT700</b><span>Issue of a Documentary Credit</span><small>Letter of credit issuance</small></div>
+    <div class="msg rv"><b>MT707</b><span>Amendment to a Documentary Credit</span><small>Credit amendments</small></div>
+    <div class="msg rv"><b>MT750</b><span>Advice of Discrepancy</span><small>Document discrepancies</small></div>
+    <div class="msg rv"><b>MT752</b><span>Authorisation to Pay, Accept or Negotiate</span><small>Refused-document follow-up</small></div>
+    <div class="msg rv"><b>MT754</b><span>Advice of Payment / Acceptance / Negotiation</span><small>Settlement advice</small></div>
+    <div class="msg rv"><b>MT103</b><span>Single Customer Credit Transfer</span><small>International payment transfers</small></div>
+  </div>
+  <div class="flow rv">
+    <div class="step"><span class="n">01</span><h4>Prepare</h4><p>Draft SWIFT messages for documentary credits and MT103 transfers on Alliance Access/Entry.</p></div>
+    <div class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div>
+    <div class="step"><span class="n">02</span><h4>Review</h4><p>Check against UCP 600 and handle refused-document cases through MT752 follow-up.</p></div>
+    <div class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></div>
+    <div class="step"><span class="n">03</span><h4>Authorizer approval</h4><p>Messages are handed over ready for approval, with accuracy and integrity checked against CBL/IRIS.</p></div>
+  </div>
+  <div class="stds rv"><span class="std">UCP 600</span><span class="std">SWIFT CSP · CSCF</span><span class="std">Alliance Access / Entry</span><span class="std">CBL / IRIS</span></div>
+</div></div>
+<section id="stack"><div class="wrap">
+  <div class="head rv"><span class="tag">Engineering</span><h2>How I build &amp; what I build with</h2></div>
+  <div class="stack">
+    <div class="card rv"><h3 class="mono-l" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px">Delivery process</h3>
+      <div class="build">
+        <div class="bstep"><span class="n">01</span><div><h4>Analyze</h4><p>Technical requirements and systems analysis.</p></div></div>
+        <div class="bstep"><span class="n">02</span><div><h4>Design</h4><p>UI/UX to international standards, database and algorithm design.</p></div></div>
+        <div class="bstep"><span class="n">03</span><div><h4>Build</h4><p>Mobile applications, web systems and interactive dashboards.</p></div></div>
+        <div class="bstep"><span class="n">04</span><div><h4>Test &amp; secure</h4><p>Performance testing, closing security gaps, improving user experience.</p></div></div>
+      </div></div>
+    <div class="card rv"><h3 class="mono-l" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:16px">Technical stack</h3>
+      <div class="matrix">
+        <div class="r"><b>Mobile</b><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span></div></div>
+        <div class="r"><b>Design</b><div class="chips"><span class="chip">UI/UX Design</span></div></div>
+        <div class="r"><b>Data &amp; logic</b><div class="chips"><span class="chip">Database Design</span><span class="chip">Algorithm Design</span><span class="chip">Systems Analysis</span></div></div>
+        <div class="r"><b>Delivery</b><div class="chips"><span class="chip">Web Systems</span><span class="chip">Dashboards</span></div></div>
+        <div class="r"><b>Security</b><div class="chips"><span class="chip">Cybersecurity</span><span class="chip">Systems Protection</span><span class="chip">Information Security</span></div></div>
+      </div></div>
   </div>
   <div class="two">
     <div class="card rv"><h3 style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-bottom:16px">Core competencies</h3>
@@ -326,22 +409,37 @@ footer b{color:#cfd6ee}
       <div class="lang"><div>Arabic</div><div>English <small>Professional fluency</small></div></div></div>
   </div>
 </div></section>
-
 <section id="projects"><div class="wrap">
-  <div class="head rv"><span class="tag">Featured projects</span><h2>Selected work</h2></div>
+  <div class="head rv"><span class="tag">Featured projects</span><h2>Selected work &amp; system design</h2></div>
   <div class="projects">
     <article class="card proj rv">
       <div class="art"><b>TELECOM</b><svg viewBox="0 0 64 64"><rect x="16" y="6" width="32" height="46" rx="6"/><path d="M22 6v8h20V6M24 28h16M24 36h16M24 44h10"/><path d="M8 58h48"/></svg></div>
       <div class="body"><h3>SIM Card Management System for Telecom Providers</h3>
         <p>A comprehensive, advanced system for managing subscriber data and tracking SIM cards, including a precise operational reporting module supporting real-time strategic decision-making.</p>
-        <div class="chips"><span class="chip">Subscriber data</span><span class="chip">SIM tracking</span><span class="chip">Operational reporting</span></div></div>
+        <div class="arch"><div class="nd">Subscriber<br>data</div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><div class="nd hi">SIM management<br>system</div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><div class="nd">Operational<br>reporting</div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><div class="nd">Real-time<br>decisions</div></div></div>
     </article>
     <article class="card proj rv">
       <div class="art"><b>PUBLIC SERVICE</b><svg viewBox="0 0 64 64"><rect x="20" y="4" width="24" height="42" rx="5"/><path d="M28 40h8M32 14v14M25 21h14"/><rect x="6" y="40" width="52" height="18" rx="4"/><path d="M14 49h14M36 49h14"/></svg></div>
       <div class="body"><h3>Citizen Reporting System — Public Service Platform</h3>
         <p>An integrated civic-service project featuring a citizen-facing mobile app for submitting reports, paired with an advanced admin dashboard for real-time report management, routing, and tracking.</p>
-        <div class="chips"><span class="chip">Mobile app</span><span class="chip">Admin dashboard</span><span class="chip">Report routing &amp; tracking</span></div></div>
+        <div class="arch"><div class="nd">Citizen<br>mobile app</div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><div class="nd hi">Report<br>submission</div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><div class="nd">Admin<br>dashboard</div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span><div class="nd">Routing &amp;<br>tracking</div></div></div>
     </article>
+  </div>
+</div></section>
+
+
+<section id="education"><div class="wrap">
+  <div class="head rv"><span class="tag">Education</span><h2>An international academic path</h2><p>Three universities, three countries — from information security to software engineering.</p></div>
+  <div class="journey">
+    <div class="stop rv"><div class="pin">01</div><div class="card"><span class="cty">Belarus</span><h3>Information Security</h3><p class="u">Belarusian State University</p><span class="yr">1st Year</span></div></div>
+    <div class="stop rv"><div class="pin">02</div><div class="card"><span class="cty">Turkey</span><h3>Computer Engineering</h3><p class="u">Üsküdar University</p><span class="yr">2nd Year</span></div></div>
+    <div class="stop rv"><div class="pin">03</div><div class="card" style="background:linear-gradient(160deg,var(--navy),var(--navy3));border:0"><span class="cty" style="color:var(--gold2)">Libya</span><h3 style="color:#fff">B.Sc. Computer Science</h3><p class="u" style="color:#b7c0de">Software Engineering Track<br>Al-Refaq National University</p><span class="yr" style="background:rgba(255,255,255,.14);color:var(--gold2)">3rd &amp; 4th Year</span></div></div>
+  </div>
+  <h3 class="sub-h rv">Certifications</h3>
+  <div class="certs">
+    <div class="card cert rv"><span class="n">1</span><div><h4>UI/UX Design Certification</h4><p>Accredited by the United Nations (UN)</p></div></div>
+    <div class="card cert rv"><span class="n">2</span><div><h4>Mobile Application Development — Flutter</h4></div></div>
+    <div class="card cert rv"><span class="n">3</span><div><h4>Cybersecurity Fundamentals</h4><p>Specialized Professional Certificate — Systems Protection &amp; Information Security</p></div></div>
   </div>
 </div></section>
 
@@ -369,7 +467,7 @@ footer b{color:#cfd6ee}
 <script>
 const VCARD = "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Ben Jama;Ayham Hakim;;;\r\nFN:Ayham Hakim Ben Jama\r\nTITLE:Banking Operations & Foreign Affairs Specialist | Software Engineer\r\nTEL;TYPE=CELL:+218912333000\r\nTEL;TYPE=CELL,VOICE:+218913223140\r\nEMAIL;TYPE=INTERNET:Ayhamlaptop03@gmail.com\r\nADR;TYPE=WORK:;;;Tripoli;;;Libya\r\nURL:https://ayham03.github.io/Ay/\r\nEND:VCARD\r\n";
 const nav=document.getElementById('nav'), links=document.getElementById('links'), burger=document.getElementById('burger');
-const onScroll=()=>nav.classList.toggle('solid',scrollY>30); onScroll(); addEventListener('scroll',onScroll,{passive:true});
+const prog=document.getElementById('prog');const onScroll=()=>{nav.classList.toggle('solid',scrollY>30);const h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%'}; onScroll(); addEventListener('scroll',onScroll,{passive:true});
 burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');burger.setAttribute('aria-expanded',false)}));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
