@@ -3,15 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ayham Hakim Bin Jame — Banking Operations & Software Engineer</title>
-<meta name="description" content="Portfolio of Ayham Hakim Bin Jame — Banking Operations & Foreign Affairs Specialist (SWIFT, documentary credits) and Software Engineer (Flutter, UI/UX, cybersecurity). Tripoli, Libya.">
+<title>Ayham Hakim Ben Jama — Banking Operations & Software Engineer</title>
+<meta name="description" content="Portfolio of Ayham Hakim Ben Jama — Banking Operations & Foreign Affairs Specialist (SWIFT, documentary credits) and Software Engineer (Flutter, UI/UX, cybersecurity). Tripoli, Libya.">
 <meta name="theme-color" content="#0b1737">
 <link rel="canonical" href="https://ayham03.github.io/Ay/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Ayham Hakim Bin Jame — Banking Operations & Software Engineer">
+<meta property="og:title" content="Ayham Hakim Ben Jama — Banking Operations & Software Engineer">
 <meta property="og:description" content="SWIFT & documentary credits specialist with a software engineering background — Flutter, UI/UX, cybersecurity.">
 <meta property="og:url" content="https://ayham03.github.io/Ay/">
-<meta property="og:image" content="https://ayham03.github.io/Ay/assets/ayham.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -65,7 +64,11 @@ h1 em{font-style:normal;color:var(--gold2)}
 .btn.line:hover{background:rgba(255,255,255,.12)}
 .photo{position:relative;justify-self:center;width:min(310px,82%)}
 .photo .frame{position:relative;border-radius:200px 200px 28px 28px;padding:7px;background:conic-gradient(from 200deg,var(--gold),var(--gold2),var(--gold),#8a6d36,var(--gold));box-shadow:0 30px 70px rgba(0,0,0,.45)}
-.photo img{border-radius:194px 194px 22px 22px;width:100%;aspect-ratio:4/5;object-fit:cover;background:#16296a}
+.mono{border-radius:194px 194px 22px 22px;width:100%;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;color:var(--gold2);position:relative;overflow:hidden;background:radial-gradient(90% 70% at 50% 0%,rgba(184,151,90,.28),transparent 65%),linear-gradient(165deg,#12276b,#0a1533)}
+.mono span{font-family:var(--serif);font-size:96px;font-weight:600;line-height:1;letter-spacing:.02em}
+.mono small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#b7c0de;font-weight:600;line-height:1.7}
+.mono::before{content:"";position:absolute;inset:0;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath d='M32 4l7 16 16-7-7 16 16 7-16 7 7 16-16-7-7 16-7-16-16 7 7-16-16-7 16-7-7-16 16 7z' fill='none' stroke='%23e6d3a0' stroke-width='1'/%3E%3C/svg%3E")}
+.mono *{position:relative}
 .badge{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);padding:10px 16px;border-radius:16px;font-size:12.5px;font-weight:700;line-height:1.3;box-shadow:0 14px 34px rgba(0,0,0,.28)}
 .badge small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
 .badge i{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(184,151,90,.25);flex:none}
@@ -189,7 +192,7 @@ footer b{color:#cfd6ee}
   .hero{padding:118px 0 100px}
   .hero .wrap{grid-template-columns:1fr;gap:44px;text-align:center}
   .eyebrow{justify-content:center}.headline,.lead{margin-inline:auto}.btns{justify-content:center}
-  .photo{order:-1;width:min(236px,64%)}.badge.a{left:-26px;bottom:34px}.badge.b{right:-26px;top:30px}.hero{padding-top:104px}
+  .photo{order:-1;width:min(220px,60%)}.badge.a{left:-26px;bottom:34px}.badge.b{right:-26px;top:30px}.hero{padding-top:104px}
   .facts .grid{grid-template-columns:repeat(2,1fr)}.fact:nth-child(2){border-inline-end:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .about,.two,.contact .wrap{grid-template-columns:1fr}
   .edu,.certs,.skills,.projects{grid-template-columns:1fr}
@@ -204,11 +207,11 @@ footer b{color:#cfd6ee}
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Home"><b>AH</b><span>Ayham Bin Jame</span></a>
+    <a class="logo" href="#top" aria-label="Home"><b>AH</b><span>Ayham Ben Jama</span></a>
     <nav class="links" id="links" aria-label="Main">
       <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a>
-      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-      <a class="cta" href="assets/Ayham-Hakim-Bin-Jame-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a class="cta" href="#contact">Contact</a>
     </nav>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
       <svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -221,16 +224,16 @@ footer b{color:#cfd6ee}
   <div class="wrap">
     <div>
       <span class="eyebrow">Tripoli, Libya</span>
-      <h1>Ayham Hakim <em>Bin&nbsp;Jame</em></h1>
+      <h1>Ayham Hakim <em>Ben&nbsp;Jama</em></h1>
       <p class="headline">Banking Operations &amp; Foreign Affairs Specialist <span>|</span> Software Engineer</p>
       <p class="lead">Where international banking meets software engineering — SWIFT messaging and documentary credits by day, Flutter apps, dashboards and secure systems by design.</p>
       <div class="btns">
         <a class="btn gold" href="#contact">Get in touch <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-        <a class="btn line" href="assets/Ayham-Hakim-Bin-Jame-CV.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 20h16"/></svg> Download CV</a>
+        <a class="btn line" href="#experience">View experience</a>
       </div>
     </div>
     <div class="photo">
-      <div class="frame"><img src="assets/ayham.jpg" alt="Portrait of Ayham Hakim Bin Jame" width="720" height="900" fetchpriority="high"></div>
+      <div class="frame"><div class="mono"><span>AH</span><small>Banking Operations<br>&amp; Software Engineering</small></div></div>
       <div class="badge b"><i></i><div>Operations &amp; Foreign Affairs<small>Banking sector · 2026 — Present</small></div></div>
       <div class="badge a"><i></i><div>Freelance Software Developer<small>September 2024 — Present</small></div></div>
     </div>
@@ -361,10 +364,10 @@ footer b{color:#cfd6ee}
 </div></section>
 </main>
 
-<footer><div class="wrap"><b>Ayham Hakim Bin Jame</b> · Banking Operations Specialist &amp; Software Engineer · Tripoli, Libya — 2026</div></footer>
+<footer><div class="wrap"><b>Ayham Hakim Ben Jama</b> · Banking Operations Specialist &amp; Software Engineer · Tripoli, Libya — 2026</div></footer>
 
 <script>
-const VCARD = "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Bin Jame;Ayham Hakim;;;\r\nFN:Ayham Hakim Bin Jame\r\nTITLE:Banking Operations & Foreign Affairs Specialist | Software Engineer\r\nTEL;TYPE=CELL:+218912333000\r\nTEL;TYPE=CELL,VOICE:+218913223140\r\nEMAIL;TYPE=INTERNET:Ayhamlaptop03@gmail.com\r\nADR;TYPE=WORK:;;;Tripoli;;;Libya\r\nURL:https://ayham03.github.io/Ay/\r\nEND:VCARD\r\n";
+const VCARD = "BEGIN:VCARD\r\nVERSION:3.0\r\nN:Ben Jama;Ayham Hakim;;;\r\nFN:Ayham Hakim Ben Jama\r\nTITLE:Banking Operations & Foreign Affairs Specialist | Software Engineer\r\nTEL;TYPE=CELL:+218912333000\r\nTEL;TYPE=CELL,VOICE:+218913223140\r\nEMAIL;TYPE=INTERNET:Ayhamlaptop03@gmail.com\r\nADR;TYPE=WORK:;;;Tripoli;;;Libya\r\nURL:https://ayham03.github.io/Ay/\r\nEND:VCARD\r\n";
 const nav=document.getElementById('nav'), links=document.getElementById('links'), burger=document.getElementById('burger');
 const onScroll=()=>nav.classList.toggle('solid',scrollY>30); onScroll(); addEventListener('scroll',onScroll,{passive:true});
 burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
@@ -376,7 +379,7 @@ const secs=[...document.querySelectorAll('section[id]')], items=[...links.queryS
 addEventListener('scroll',()=>{let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-140)cur=s.id});items.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
 document.getElementById('vcf').addEventListener('click',()=>{
   const b=new Blob([VCARD],{type:'text/vcard;charset=utf-8'}),a=document.createElement('a');
-  a.href=URL.createObjectURL(b);a.download='Ayham-Hakim-Bin-Jame.vcf';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+  a.href=URL.createObjectURL(b);a.download='Ayham-Hakim-Ben-Jama.vcf';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
 });
 </script>
 </body>
